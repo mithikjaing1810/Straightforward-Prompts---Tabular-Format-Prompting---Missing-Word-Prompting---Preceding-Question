@@ -1,0 +1,1 @@
+# Straightforward-Prompts---Tabular-Format-Prompting---Missing-Word-Prompting---Preceding-Question
