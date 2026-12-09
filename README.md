@@ -1,4 +1,4 @@
-# Ex.No.3 – Explaining the Following Prompt Engineering Types with Examples
+# Ex.No.3-Explaing the following Prompt Engineering types with examples - Straightforward Prompts - Tabular Format Prompting - Missing Word Prompting - Preceding Question Prompting.
 
 **NAME:**  Mithik jain G
 
